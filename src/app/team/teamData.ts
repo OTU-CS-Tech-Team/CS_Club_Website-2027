@@ -95,7 +95,7 @@ export const marketingTeam: TeamMember[] = [
         Image: "/Images/Avi.jpg",
         name: "Avi",
         role: "Marketing Coordinator",
-        link: "",
+        link: "https://www.linkedin.com/in/avi-j-b91b22452/",
     },
 ];
 export const operationsTeam: TeamMember[] = [
