@@ -83,7 +83,7 @@ export const marketingTeam: TeamMember[] = [
         Image: "/Images/Atifa_Baz_photo.jpg",
         name: "Atifa",
         role: "Marketing Coordinator",
-        link: "",
+        link: "https://www.linkedin.com/in/atifa-baz-4655833a8/",
     },
     {
         Image: "/Images/Jaedyn.jpg",
