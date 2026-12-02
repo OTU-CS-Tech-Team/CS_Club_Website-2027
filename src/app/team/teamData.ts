@@ -12,21 +12,9 @@ export const presidents: TeamMember[] = [
         role: "Co-President",
         link: "https://www.linkedin.com/in/maryam-baz-mb1423/",
     },
-    {
-        Image: "/Images/Abdul.png",
-        name: "Abdul Muquit",
-        role: "Co-President",
-        link: "https://www.linkedin.com/in/abdul-muqit-afzal/",
-    },
 ];
 
 export const vicePresidents: TeamMember[] = [
-    {
-        Image: "/Images/Samad.jpg",
-        name: "Samad",
-        role: "Vice-President",
-        link: "https://www.linkedin.com/in/samadaku/",
-    },
     {
         Image: "/Images/Samir.jpg",
         name: "Samir",
@@ -59,6 +47,12 @@ export const techTeam: TeamMember[] = [
         role: "Technology Officer",
         link: "https://www.linkedin.com/in/xavier-koch-527bb2387/",
     },
+    {
+        Image: "/Images/Olatomiwa.jpg",
+        name: "Olatomiwa",
+        role: "Technology Officer",
+        link: "https://www.linkedin.com/in/olatomiwa-banjoko/",
+    },
 ];
 export const marketingTeam: TeamMember[] = [
     {
@@ -76,7 +70,7 @@ export const marketingTeam: TeamMember[] = [
     {
         Image: "/Images/Hemanti.png",
         name: "Hemanti",
-        role: "Marketing Coordinator",
+        role: "Marketing Officer",
         link: "https://www.linkedin.com/in/hemanti-badam-9b6986396/",
     },
     {
@@ -91,25 +85,31 @@ export const marketingTeam: TeamMember[] = [
         role: "Marketing Coordinator",
         link: "",
     },
+    {
+        Image: "/Images/Jaedyn.jpg",
+        name: "Jaedyn",
+        role: "Marketing Coordinator",
+        link: "https://www.linkedin.com/in/jaedyn-boongaling-614463387/",
+    },
+    {
+        Image: "/Images/Avi.jpg",
+        name: "Avi",
+        role: "Marketing Coordinator",
+        link: "https://www.linkedin.com/in/avi-j-b91b22452/",
+    },
 ];
 export const operationsTeam: TeamMember[] = [
     {
-        Image: "/Images/Ihsan.jpg",
-        name: "Ihsan",
+        Image: "/Images/Akeell.png",
+        name: "Akeell",
         role: "Director of Operations",
-        link: "https://www.linkedin.com/in/mohammad-ihsan-wadid-47596b36b/",
+        link: "https://www.linkedin.com/in/akeell-parameswaran/",
     },
     {
         Image: "/Images/Aakash.png",
         name: "Aakash",
         role: "Tech Operations Officer",
         link: "https://www.linkedin.com/in/aakashharen/",
-    },
-    {
-        Image: "/Images/Akeell.png",
-        name: "Akeell",
-        role: "Operations Officer",
-        link: "https://www.linkedin.com/in/akeell-parameswaran/",
     },
 ];
 export const eventsTeam: TeamMember[] = [
@@ -128,7 +128,7 @@ export const eventsTeam: TeamMember[] = [
     {
         Image: "/Images/Haris.jpg",
         name: "Haris",
-        role: "Events Coordinator",
+        role: "Events Officer",
         link: "https://www.linkedin.com/in/haris-khan-915300246/",
     },
     {
@@ -163,25 +163,19 @@ export const sponsorsTeam: TeamMember[] = [
         role: "Partnerships Officer",
         link: "",
     },
+    {
+        Image: "/Images/Jennifer.jpg",
+        name: "Jennifer",
+        role: "Partnerships Officer",
+        link: "https://www.linkedin.com/in/jennifer-zheng-67a06436b/",
+    },
 ];
 export const advisors: TeamMember[] = [
-    {
-        Image: "/Images/Yousaf.jpg",
-        name: "Yousaf",
-        role: "Executive Advisor",
-        link: "https://www.linkedin.com/in/yousafajan/?isSelfProfile=false",
-    },
     {
         Image: "/Images/Kevin.jpg",
         name: "Kevin",
         role: "Executive Secretary",
         link: "https://www.linkedin.com/in/kevintheinnovator/",
-    },
-    {
-        Image: "/Images/Wasay.png",
-        name: "Wasay",
-        role: "Executive Advisor",
-        link: "https://www.linkedin.com/in/wasayaamir/",
     },
     {
         Image: "/Images/Taha.jpg",

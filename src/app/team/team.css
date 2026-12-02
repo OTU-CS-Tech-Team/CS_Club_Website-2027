@@ -343,6 +343,44 @@
   transform: translateX(-50%);
 }
 
+/* Split officers (desktop only): director trunk -> bar -> two columns of officers.
+   Officer cards shrink so two fit in one department column; the trunk and bar are
+   the container's pseudo-elements, and each officer's own stem joins it to the bar
+   or to the card above. Only even counts split (see page.tsx), so both columns match. */
+
+@media (min-width: 701px) {
+  .all-officers--split {
+    --card-w: min(calc((100cqw / var(--n) - 2 * var(--gap)) / 2), 12.5rem);
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, var(--card-w));
+    column-gap: var(--gap);
+    padding-top: var(--trunk);
+  }
+
+  .all-officers--split::before,
+  .all-officers--split::after {
+    content: "";
+    position: absolute;
+    background: var(--team-purple);
+  }
+
+  .all-officers--split::before {
+    top: 0;
+    left: 50%;
+    width: var(--tree-line);
+    height: var(--trunk);
+    transform: translateX(-50%);
+  }
+
+  .all-officers--split::after {
+    top: var(--trunk);
+    left: calc(var(--card-w) / 2 - var(--tree-line) / 2);
+    right: calc(var(--card-w) / 2 - var(--tree-line) / 2);
+    height: var(--tree-line);
+  }
+}
+
 .all-advisors-heading {
   margin-top: 3rem !important;
 }
@@ -381,14 +419,6 @@
   border-radius: 50%;
   object-fit: cover;
   object-position: center 20%;
-}
-
-/* Wasay's photo is a wide shot: shift it so his face is centred and zoom in.
-   The clip-path keeps the visible circle the same size after scaling (43.5% * 1.15 = 50%). */
-.teamCard > img[src="/Images/Wasay.png"] {
-  object-position: 62% center;
-  transform: scale(1.15);
-  clip-path: circle(43.5%);
 }
 
 .teamCard h3 {
