@@ -70,7 +70,7 @@ export const marketingTeam: TeamMember[] = [
     {
         Image: "/Images/Hemanti.png",
         name: "Hemanti",
-        role: "Marketing Coordinator",
+        role: "Marketing Officer",
         link: "https://www.linkedin.com/in/hemanti-badam-9b6986396/",
     },
     {
@@ -128,7 +128,7 @@ export const eventsTeam: TeamMember[] = [
     {
         Image: "/Images/Haris.jpg",
         name: "Haris",
-        role: "Events Coordinator",
+        role: "Events Officer",
         link: "https://www.linkedin.com/in/haris-khan-915300246/",
     },
     {

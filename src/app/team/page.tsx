@@ -125,9 +125,9 @@ function AllTeamsView() {
             <div key={dept.id} className={`all-dept ${i === centerIndex ? "all-dept--center" : ""}`}>
               <h2>{dept.name}</h2>
               <MemberCard member={director} />
-              {/* Three or more officers split into two columns so long teams don't
-                  tower over the rest of the chart. */}
-              <div className={`all-officers ${officers.length >= 3 ? "all-officers--split" : ""}`}>
+              {/* An even number of officers splits into two equal columns so long teams
+                  don't tower over the rest of the chart; an odd number stays one straight line. */}
+              <div className={`all-officers ${officers.length > 1 && officers.length % 2 === 0 ? "all-officers--split" : ""}`}>
                 {officers.map((member) => (
                   <div key={member.name} className="all-officer">
                     <MemberCard member={member} />

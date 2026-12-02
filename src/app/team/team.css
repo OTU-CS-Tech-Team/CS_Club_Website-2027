@@ -346,7 +346,7 @@
 /* Split officers (desktop only): director trunk -> bar -> two columns of officers.
    Officer cards shrink so two fit in one department column; the trunk and bar are
    the container's pseudo-elements, and each officer's own stem joins it to the bar
-   or to the card above. An odd one out stays in the left column under its chain. */
+   or to the card above. Only even counts split (see page.tsx), so both columns match. */
 
 @media (min-width: 701px) {
   .all-officers--split {
