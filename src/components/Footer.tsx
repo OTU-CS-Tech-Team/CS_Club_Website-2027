@@ -1,14 +1,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { JetBrains_Mono } from 'next/font/google';
+import { jetbrainsMono as mono } from '@/fonts';
 import { getFooterSocials } from '@/data/socials';
 import styles from './footer.module.css';
-
-const mono = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500'],
-  display: 'swap',
-});
 
 const columns = [
   {

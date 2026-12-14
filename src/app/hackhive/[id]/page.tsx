@@ -1,13 +1,7 @@
 import { notFound } from 'next/navigation';
-import { Caveat } from 'next/font/google';
+import { caveat } from '@/fonts';
 import ProjectDetailView from '@/components/hackhive/ProjectDetailView';
 import { getProjectById, hackhiveProjects } from '@/data/hackhive';
-
-const caveat = Caveat({
-  subsets: ['latin'],
-  weight: ['400', '600', '700'],
-  display: 'swap',
-});
 
 type PageProps = {
   params: Promise<{ id: string }>;
