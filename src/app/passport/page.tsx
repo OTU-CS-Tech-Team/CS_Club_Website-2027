@@ -1,13 +1,10 @@
 import { redirect } from 'next/navigation';
-import { Press_Start_2P, VT323 } from 'next/font/google';
+import { pressStart2P as pixel, vt323 as terminal } from '@/fonts';
 import { createClient } from '@/lib/supabase/server';
 import { getMailingListStatus } from '@/app/mailing-list/actions';
 import { mintCheckinToken } from './actions';
 import Passport from './Passport';
 import AlertsBanner from './AlertsBanner';
-
-const pixel = Press_Start_2P({ weight: '400', subsets: ['latin'], variable: '--font-pixel', display: 'swap' });
-const terminal = VT323({ weight: '400', subsets: ['latin'], variable: '--font-terminal', display: 'swap' });
 
 export const metadata = {
   title: 'Member Passport',
