@@ -21,6 +21,12 @@ export const vicePresidents: TeamMember[] = [
         role: "Vice-President",
         link: "https://www.linkedin.com/in/samir-chowdhury23/",
     },
+    {
+        Image: "/Images/Haris.jpg",
+        name: "Haris",
+        role: "Vice-President",
+        link: "https://www.linkedin.com/in/haris-khan-915300246/",
+    },
 ];
 export const techTeam: TeamMember[] = [
     {
@@ -124,12 +130,6 @@ export const eventsTeam: TeamMember[] = [
         name: "Thomas",
         role: "Events Coordinator",
         link: "https://www.linkedin.com/in/thomas-mitchinson/",
-    },
-    {
-        Image: "/Images/Haris.jpg",
-        name: "Haris",
-        role: "Events Officer",
-        link: "https://www.linkedin.com/in/haris-khan-915300246/",
     },
     {
         Image: "/Images/Bach.jpg",
