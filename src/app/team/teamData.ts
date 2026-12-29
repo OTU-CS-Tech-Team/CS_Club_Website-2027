@@ -9,7 +9,7 @@ export const presidents: TeamMember[] = [
     {
         Image: "/Images/Maryam.png",
         name: "Maryam",
-        role: "Co-President",
+        role: "President",
         link: "https://www.linkedin.com/in/maryam-baz-mb1423/",
     },
 ];
