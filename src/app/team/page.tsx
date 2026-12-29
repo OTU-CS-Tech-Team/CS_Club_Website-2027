@@ -28,7 +28,7 @@ type TeamGroup = {
 };
 
 const groups: TeamGroup[] = [
-  { id: "presidents", name: "Presidents", kind: "row", members: teamData.presidents },
+  { id: "presidents", name: "President", kind: "row", members: teamData.presidents },
   { id: "vice-presidents", name: "Vice Presidents", kind: "row", members: teamData.vicePresidents },
   { id: "tech", name: "Tech Team", kind: "tree", members: teamData.tech },
   { id: "marketing", name: "Marketing Team", kind: "tree", members: teamData.marketing },
@@ -101,7 +101,7 @@ function AllTeamsView() {
 
   return (
     <section className="team-view team-all">
-      <h2>Presidents</h2>
+      <h2>President</h2>
       <div className="team-row">
         {presidents.map((member) => (
           <MemberCard key={member.name} member={member} />
